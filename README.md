@@ -1,40 +1,43 @@
-# Hello, I'm CHANGEME
-<a href="[https://linkedin.com](https://www.linkedin.com/in/abdallah-shalabi-08b214180/)"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# Hello, I'm Abdallah.Shalabi
+<a href="https://www.linkedin.com/in/abdallah-shalabi-08b214180/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-[Brief Introduction - Remove this afterwards]
+I am a Mechatronics Engineering student at the University of Jordan, where I study the intersection of complex physical systems and software. I am currently bridging this engineering background with my passion for cybersecurity, with the ultimate goal of becoming a Cloud Security Engineer.
 
-I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
+To build a strong foundation, I am currently mastering SOC operations and documentation. I love the logic of solving programming challenges with Python and am a firm believer in 'learning in public'—regularly documenting my labs and project breakthroughs as I work toward my certifications and degree.
 
 ## Objective
-[Provide Objective - Remove this afterwards]]
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+Goal: Cloud Security Engineer ☁️🛡️
 
-## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+Current Milestone: Mastering the SOC Analyst toolkit (SIEM, Playbooks, Linux).
 
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+The Process: Documenting 100% of my labs and projects here to track my growth and share knowledge with the community.
 
-## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
+Background: Mechatronics Engineering @ University of Jordan.
+
+## 🛠️ Skills & Lab Documentation
+
+| Skill | Associated Project |
+| :--- | :--- |
+| **SIEM Implementation & Log Analysis** | [Detection Lab](./link-to-repo) |
+| **Vulnerability Assessment (Nmap/Metasploit)** | [Network Audit Lab](./link-to-repo) |
+| **Web App Security Analysis (Burp Suite)** | [OWASP Top 10 Lab](./link-to-repo) |
+| **Security Automation & SOAR (Shuffle)** | [SOC Automation Lab](./link-to-repo) |
+| **Incident Response & Case Management** | [TheHive Lab](./link-to-repo) |
+| **Network Traffic Analysis (Wireshark/Zeek)** | [Packet Analysis Project](./link-to-repo) |
+| **Scripting & Logic (Python/Bash)** | [CodeWars & Automation Scripts](./link-to-repo) |
+| **Linux System Hardening & Auditing** | [Linux Security Lab](./link-to-repo) |
+
+## 🛠️ Tools
 
 ### Network
 <div>
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
     <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
 </div>
 
 ### Endpoint
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
 </div>
 
@@ -42,19 +45,19 @@ My journey in computer science has led me to develop a passion for cybersecurity
 <div>
     <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
 </div>
 
-## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
+## 🎓 Certification Roadmap
+
 <div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/CompTIA%20Security%2B-In%20Progress-yellow?style=for-the-badge&logo=comptia&logoColor=white" />
+  
+  <img src="https://img.shields.io/badge/CompTIA%20Network%2B-In%20Progress-yellow?style=for-the-badge&logo=comptia&logoColor=white" />
+  
+  <img src="https://img.shields.io/badge/Google%20Cybersecurity-Professional%20Certificate-blue?style=for-the-badge&logo=google&logoColor=white" />
 </div>
+
+> **Note:** Currently pursuing these certifications to solidify my foundational knowledge in SOC operations and Cloud Security.
 
 ## Projects
-- Detection Lab
-- SOC Automation Project
+- test project
